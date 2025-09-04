@@ -1,11 +1,10 @@
-# Getting Started
-Install the dependencies and run the project
-```
-npm install
-npm start
-```
+# Poetic quote generator
+Explore AI-generated poetry and images inspired by your favorite activities and places.
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
+My first attempt writing JavaScript!
+
+AI tools: ChatGPT, Unsplash
+
 ## About Scrimba
 
 At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
